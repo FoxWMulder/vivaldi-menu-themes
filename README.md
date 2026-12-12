@@ -43,4 +43,4 @@ MIT — см. [LICENSE](LICENSE). Идея и значительная част�
 
 ---
 
-Поддержать автора: 💖 [https://boosty.to/foxwmulder](https://boosty.to/foxwmulder)
+[https://boosty.to/foxwmulder](Поддержать автора 💖)
