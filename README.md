@@ -43,5 +43,5 @@ MIT — см. [LICENSE](LICENSE). Идея и значительная част�
 
 ---
 
-[Поддержать автора 💖](https://boosty.to/foxwmulder)
-
+[Поддержать автора на Boosty💖](https://boosty.to/foxwmulder)
+<a href="https://dalink.to/foxwmulder"> ☕️ Угостить автора кофе </a>
